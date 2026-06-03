@@ -18,7 +18,7 @@ Los estudiantes deben contar con:
 - Docker instalado en el sistema operativo
 - Docker Compose integrado (comando `docker compose`)
 - Git instalado
-- Puertos libres: 8080, 8081 y 3306
+- Puertos libres: 8080, 8081 y 3310
 
 ## 3. Obtención del repositorio
 
